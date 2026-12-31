@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Fond de l'icône de l'app : le sarcelle d'origine. Il ne suit pas la palette du kit. -->
-<resources>
-    <color name="icone_fond">#0F6E66</color>
-</resources>
