@@ -165,7 +165,7 @@ public final class Ecrans {
         Context inverse = new ContextThemeWrapper(a.createConfigurationContext(conf), R.style.AfTheme);
         inverse.getTheme().applyStyle(Apparence.surcouche(Apparence.accent(a)), true);
         return MaterialColors.getColor(inverse, androidx.appcompat.R.attr.colorPrimary,
-                inverse.getColor(io.github.auborddulit.kit.base.R.color.kit_sarcelle));
+                inverse.getColor(io.github.auborddulit.kit.base.R.color.kit_torrent));
     }
 
     /** Ouvre une adresse dans le navigateur ; sans navigateur, l'adresse s'affiche dans un bandeau. */

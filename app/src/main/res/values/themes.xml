@@ -23,16 +23,16 @@
 		<item name="elevationOverlayEnabled">false</item>
 		<item name="android:textColorPrimary">@color/kit_texte</item>
 		<item name="android:textColorSecondary">@color/kit_texte_secondaire</item>
-		<!-- Accent par défaut (Sarcelle) : remplacé par la surcouche choisie -->
-		<item name="colorPrimary">@color/kit_sarcelle</item>
-		<item name="colorOnPrimary">@color/kit_sarcelle_sur_accent</item>
-		<item name="colorPrimaryContainer">@color/kit_sarcelle_doux</item>
-		<item name="colorOnPrimaryContainer">@color/kit_sarcelle_texte_doux</item>
-		<item name="colorSecondary">@color/kit_sarcelle</item>
-		<item name="colorOnSecondary">@color/kit_sarcelle_sur_accent</item>
-		<item name="colorSecondaryContainer">@color/kit_sarcelle_doux</item>
-		<item name="colorOnSecondaryContainer">@color/kit_sarcelle_texte_doux</item>
-		<item name="colorAccent">@color/kit_sarcelle</item>
+		<!-- Accent par défaut (Torrent) : remplacé par la surcouche choisie -->
+		<item name="colorPrimary">@color/kit_torrent</item>
+		<item name="colorOnPrimary">@color/kit_torrent_sur_accent</item>
+		<item name="colorPrimaryContainer">@color/kit_torrent_doux</item>
+		<item name="colorOnPrimaryContainer">@color/kit_torrent_texte_doux</item>
+		<item name="colorSecondary">@color/kit_torrent</item>
+		<item name="colorOnSecondary">@color/kit_torrent_sur_accent</item>
+		<item name="colorSecondaryContainer">@color/kit_torrent_doux</item>
+		<item name="colorOnSecondaryContainer">@color/kit_torrent_texte_doux</item>
+		<item name="colorAccent">@color/kit_torrent</item>
 		<item name="android:statusBarColor">@android:color/transparent</item>
 		<item name="android:navigationBarColor">@android:color/transparent</item>
 		<item name="android:windowLightStatusBar">true</item>
