@@ -1,22 +1,38 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Dessin de l'icône de l'app : deux rafales et un nuage, au trait (même dessin que
-     branding/arcticons/gust_busters.svg, sur sa grille de 48). Il est agrandi et centré dans la
-     zone toujours visible de l'icône. Il sert aussi de calque monochrome pour les icônes à thème. -->
+<!-- Fabriqué par kit-graphisme-app/outils/icones.py : ne pas modifier à la main. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
     <group
-        android:scaleX="1.0833"
-        android:scaleY="1.0833"
-        android:translateX="27.73"
-        android:translateY="31.25">
+        android:scaleX="1.25"
+        android:scaleY="1.25"
+        android:translateX="24"
+        android:translateY="24">
         <path
-            android:pathData="M6 17.5h22a5 5 0 1 0-5-5M6 24.5h30a5 5 0 1 1-5 5M10 31.5h12M30 12.5a8 8 0 0 1 12.5 4"
-            android:strokeColor="#FFFFFFFF"
+            android:pathData="M 3.5 20.068 h 24.712 a 5.616 5.616 0 1 0 -5.616 -5.616"
+            android:strokeColor="#14181A"
+            android:strokeWidth="1.6"
             android:strokeLineCap="round"
-            android:strokeLineJoin="round"
-            android:strokeWidth="2.2" />
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M 3.5 27.932 h 33.699 a 5.616 5.616 0 1 1 -5.616 5.616"
+            android:strokeColor="#14181A"
+            android:strokeWidth="1.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M 7.993 35.795 h 13.479"
+            android:strokeColor="#14181A"
+            android:strokeWidth="1.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M 30.459 14.452 a 8.986 8.986 0 0 1 14.041 4.493"
+            android:strokeColor="#14181A"
+            android:strokeWidth="1.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
     </group>
 </vector>
